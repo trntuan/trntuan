@@ -1,6 +1,6 @@
-![Truong Ngoc Tuan — Mobile apps and backend services](banner.png)
+![Truong Ngoc Tuan — Computer Science and Software Engineering](banner.png)
 
-I build mobile apps with Flutter and React Native and write backend services with NestJS.
+I’m interested in how software systems store data, communicate and adapt to change.
 
 ### Selected work
 
@@ -8,7 +8,7 @@ I build mobile apps with Flutter and React Native and write backend services wit
 Browse a product catalog even when the network drops.
 
 **[Social Network](https://github.com/trntuan/social-network-app)** · Flutter, NestJS  
-A Flutter app for sharing posts, chatting and managing friend requests.
+A client and server for sharing posts and exchanging messages in real time.
 
 **[Udeler](https://github.com/trntuan/udemy-downloader-gui)** · Electron  
-I updated Udeler’s embedded browser to support modern business sign-in pages.
+An updated browser engine for compatibility with modern sign-in pages.
