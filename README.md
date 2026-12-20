@@ -2,13 +2,13 @@
 
 This is where I share what I’m building, experimenting with and learning along the way.
 
-### Selected work
+### Open source
 
-**[Mini Product Catalog](https://github.com/trntuan/mini-product-catalog)** · React Native, Expo  
-Browse a product catalog even when the network drops.
+**[Udeler](https://github.com/trntuan/udemy-downloader-gui)** · Desktop tools<br>
+I upgraded Electron from 11 to 45 to fix a blank IBM SkillsBuild sign-in page and added support for full organization URLs. [Original project](https://github.com/heliomarpm/udemy-downloader-gui)
 
-**[Social Network](https://github.com/trntuan/social-network-app)** · Flutter, NestJS  
-A client and server for sharing posts and exchanging messages in real time.
+**[Raven](https://github.com/trntuan/raven)** · Team messaging<br>
+A team chat platform that integrates with ERP workflows. Forked from [frappe/raven](https://github.com/frappe/raven).
 
-**[Udeler](https://github.com/trntuan/udemy-downloader-gui)** · Electron  
-An updated browser engine for compatibility with modern sign-in pages.
+**[Free Claude Code](https://github.com/trntuan/free-claude-code)** · Developer tools<br>
+Connects coding assistants to multiple model providers across terminals, editors and browsers. Forked from [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code).
