@@ -1,6 +1,6 @@
-![Truong Ngoc Tuan — Computer Science and Software Engineering](banner.png)
+![Truong Ngoc Tuan](banner.png)
 
-I’m interested in how software systems store data, communicate and adapt to change.
+This is where I share what I’m building, experimenting with and learning along the way.
 
 ### Selected work
 
